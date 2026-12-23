@@ -1,2 +1,2 @@
 # demefolo
-je pense se site te permettra de pouvoir regler tes pannaes a la maison 
+une panne à la maison ? demefolo t'aide à trouver près de chez toi la personne qui peut regler .
